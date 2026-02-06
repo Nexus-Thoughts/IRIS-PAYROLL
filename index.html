@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IRIS - Enterprise Payroll</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              main: 'var(--color-main)',
+              panel: 'var(--color-panel)',
+              accent: {
+                primary: '#2F5BFF', // Electric Royal Blue
+                secondary: '#4C7DFF', // Soft Neon Blue
+                analytics: '#2ED3B7', // Mint Green
+              },
+              text: {
+                primary: 'var(--color-text-primary)',
+                secondary: 'var(--color-text-secondary)',
+                muted: 'var(--color-text-muted)',
+              },
+              status: {
+                success: '#2ED3B7',
+                warning: '#F5C451',
+                error: '#FF5C5C',
+                info: '#4C7DFF',
+              },
+              border: {
+                DEFAULT: 'var(--color-border)',
+                hover: 'var(--color-border-hover)',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+      
+      :root {
+        --color-main: #F1F5F9;
+        --color-panel: #FFFFFF;
+        --color-text-primary: #0F172A;
+        --color-text-secondary: #475569;
+        --color-text-muted: #94A3B8;
+        --color-border: #E2E8F0;
+        --color-border-hover: #CBD5E1;
+      }
+
+      .dark {
+        --color-main: #0A0F1F;
+        --color-panel: #11172A;
+        --color-text-primary: #EAF0FF;
+        --color-text-secondary: #9AA4C7;
+        --color-text-muted: #6B7394;
+        --color-border: #1C2442;
+        --color-border-hover: #2A3563;
+      }
+
+      body {
+        background-color: var(--color-main);
+        color: var(--color-text-primary);
+        font-family: 'Inter', sans-serif;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--color-main); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--color-border); 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--color-border-hover); 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
